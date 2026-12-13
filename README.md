@@ -69,3 +69,4 @@ Yes, but resolution follows assignment order: the last applied baseline wins, an
 Vir2 Basis is a commercial product of Vir2 Software. Windows is a trademark of Microsoft Corporation. Feature names and shortcut assignments may differ between product versions; consult your vendor documentation for the release you run.
 
 <!-- m:624455d830 -->
+
